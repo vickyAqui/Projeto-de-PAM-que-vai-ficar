@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "React Native Axios",
+    "slug": "react-native-axios-client",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {},
+    "web": {}
+  }
+}
